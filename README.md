@@ -1,0 +1,2 @@
+# Construction-Site-Safety-Monitoring-using-YOLOv8.
+## Construction sites face frequent accidents due to unsafe practices and lack of continuous safety monitoring. Manual supervision is inconsistent and existing CCTV systems are reactive, not preventive. This project aims to develop an AI-based safety monitoring system using YOLOv8 to detect PPE violations and unsafe activities in real time from video feeds, enabling timely alerts and improving overall construction site safety.
